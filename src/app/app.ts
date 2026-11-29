@@ -284,8 +284,8 @@ export class App {}
 })
 export class LandingPage {
   readonly auth = inject(AuthService);
-  readonly webAppLoginUrl = 'http://localhost:4200/login';
-  readonly webAppRegisterUrl = 'http://localhost:4200/register';
+  readonly webAppLoginUrl = 'https://wayrapass-webapp.vercel.app/login';
+  readonly webAppRegisterUrl = 'https://wayrapass-webapp.vercel.app/register';
 
   readonly memberships = [
     {
