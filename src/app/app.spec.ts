@@ -44,7 +44,7 @@ describe('App', () => {
         .some((label) => link.textContent?.trim().startsWith(label)));
 
     expect(loginActions).toHaveLength(9);
-    expect(loginActions.every((link) => link.href === 'http://localhost:4200/login')).toBe(true);
+    expect(loginActions.every((link) => link.href === 'https://wayrapass-webapp.vercel.app/login')).toBe(true);
   });
 
   it('should send every registration action to the real WebApp registration', () => {
@@ -53,7 +53,7 @@ describe('App', () => {
       .filter((link) => link.textContent?.trim().startsWith('Crear cuenta') || link.classList.contains('membership-button'));
 
     expect(registrationActions).toHaveLength(4);
-    expect(registrationActions.every((link) => link.href === 'http://localhost:4200/register')).toBe(true);
+    expect(registrationActions.every((link) => link.href === 'https://wayrapass-webapp.vercel.app/register')).toBe(true);
   });
 
   it('should show only the Pro and Familiar memberships', () => {
